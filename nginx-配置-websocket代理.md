@@ -1,6 +1,3 @@
-###nginx.conf
-
-
 #user  nobody;
 worker_processes  1;
 
